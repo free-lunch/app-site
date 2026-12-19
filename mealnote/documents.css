@@ -17,8 +17,8 @@ a { color: #3a682d; text-underline-offset: .15em; }
 .effective { color: #525c50; }
 .notice { border-left: 3px solid #68b845; padding: .75rem 1rem; background: #f2f7ef; }
 table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: .95rem; }
-th, td { padding: .65rem .8rem; border: 1px solid #d9e0d4; text-align: left; vertical-align: top; }
-thead th { background: #edf4e9; }
+th, td { padding: .65rem .8rem; border: 1px solid #dedede; text-align: left; vertical-align: top; }
+thead th { background: #f2f2f2; }
 tbody th { width: 23%; }
 .field { display: none; }
 footer { margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid #d9e0d4; }
