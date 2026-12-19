@@ -24,11 +24,8 @@ tbody th { width: 23%; }
 footer { margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid #d9e0d4; }
 @media (max-width: 38rem) {
   body { padding: 1.5rem 1rem; }
-  table, tbody, tbody tr, tbody th, tbody td { display: block; }
-  thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
-  tbody tr { margin: .75rem 0; padding: .8rem; border: 1px solid #d9e0d4; border-radius: .5rem; }
-  tbody th, tbody td { width: auto; border: 0; padding: 0; }
-  tbody td { margin-top: .4rem; }
-  .field { display: block; font-size: .85rem; color: #525c50; font-weight: 600; }
-  td:only-of-type .field { display: none; }
+  table { table-layout: fixed; line-height: 1.6; }
+  th, td { padding: .5rem .4rem; }
+  thead th { position: sticky; top: 0; }
+  thead th:first-child { width: 23%; }
 }
