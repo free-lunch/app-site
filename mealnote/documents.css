@@ -14,6 +14,7 @@ h2 { margin: 2.25rem 0 .75rem; font-size: 1.25rem; }
 h3 { margin: 1.5rem 0 .5rem; font-size: 1.05rem; }
 p { margin: .75rem 0; }
 a { color: #3a682d; text-underline-offset: .15em; }
+a[href^="mailto:"], footer a[href^="/mealnote/"] { color: inherit; }
 .effective { color: #525c50; }
 table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: .95rem; }
 th, td { padding: .65rem .8rem; border: 1px solid #dedede; text-align: left; vertical-align: top; }
